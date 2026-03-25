@@ -6,7 +6,7 @@ function App() {
   const [nome, setNome] = useState("");
   const [email, setEmail] = useState("");
 
-  const API = "https://api-usuarios-1-t9ob.onrender.com/";
+  const API = "https://api-usuarios-1-t9ob.onrender.com/usuarios";
 
   const buscarUsuarios = async () => {
     const res = await fetch(API);
